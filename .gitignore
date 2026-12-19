@@ -1,0 +1,32 @@
+# ========================================
+# WaveScope Hybrid - Git Ignore
+# ========================================
+
+# Local secrets and credentials
+.env
+**/.env
+secrets.h
+**/secrets.h
+
+# Python cache and temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE and editor files
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
